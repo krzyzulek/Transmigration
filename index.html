@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Transmigration is an in-development Minecraft Java Edition utility for auditing mods and planning safe version and loader migrations.">
+<title>Transmigration — Take your modpack forward.</title>
+<style>
+:root{--bg:#0e1019;--panel:#171a28;--line:#303449;--text:#f2f2fa;--muted:#a9aec5;--purple:#b7a4ff;--green:#80e3bb;--amber:#f7d09b;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--purple);outline-offset:5px}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}header{border-bottom:1px solid var(--line);background:#10131e;position:sticky;top:0;z-index:10}nav{display:flex;justify-content:space-between;align-items:center;min-height:70px;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:770;letter-spacing:-.7px}.brand svg{width:37px;height:37px;flex:none}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px;font-weight:600}.navlinks a:hover{color:var(--text)}.hero{position:relative;overflow:hidden;padding:88px 0 64px;background:radial-gradient(ellipse at 82% 26%,#29234a 0,transparent 52%),radial-gradient(ellipse at 3% 95%,#162b36 0,transparent 48%),var(--bg)}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:54px}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--purple);font-size:13px;font-weight:800;letter-spacing:1.9px;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:var(--green)}h1,h2,h3,p{margin:0}h1{font-size:clamp(44px,6.1vw,76px);line-height:1.03;letter-spacing:-.065em;margin:19px 0 20px;max-width:660px;font-weight:810}h1 span{display:block;color:var(--purple)}.lead{color:var(--muted);font-size:19px;max-width:530px;line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:11px 22px;background:var(--purple);color:#161426;border-radius:8px;font-weight:750}.btn:hover{background:#d0c4ff}.btn.secondary{border:1px solid #474b66;background:transparent;color:var(--text)}.btn.secondary:hover{background:var(--panel)}.subline{color:#8f97af;font-size:13px}.illustration{border:1px solid #45405e;border-radius:18px;background:linear-gradient(140deg,#1d2032,#131724);padding:24px;box-shadow:0 24px 80px #05061380;position:relative}.demo-label{display:flex;align-items:center;gap:10px;justify-content:space-between;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#b9b8d1;font-weight:700;margin-bottom:22px}.mini-tag{background:#27283c;padding:4px 8px;border-radius:5px;letter-spacing:0;font-size:11px;white-space:nowrap}.instance{border:1px solid #41445e;background:#121522;border-radius:10px;padding:16px;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:center}.cube{width:46px;height:46px;color:#90afd2}.cube.new{color:var(--purple)}.instance strong{display:block;font-size:17px}.instance small{color:var(--muted);display:block;font-size:13px}.pipeline{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:10px;margin:0 0 0 21px;min-height:82px}.pipe-core{width:3px;height:82px;background:linear-gradient(#727aa3,var(--purple));position:relative;margin-left:12px}.pipe-core:after{content:"";position:absolute;bottom:0;left:-4px;width:11px;height:11px;border-bottom:3px solid var(--purple);border-right:3px solid var(--purple);transform:rotate(45deg)}.pipeline small{font-size:12px;color:var(--muted)}.pipeline strong{display:block;color:var(--green);font-size:14px}.illustration .caption{margin-top:19px;font-size:12px;color:#949ab1}.inside{padding:76px 0}.divider{border-bottom:1px solid var(--line)}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}.stat{padding:27px 28px;background:var(--panel)}.stat strong{font-size:38px;letter-spacing:-1.6px;line-height:1.05;display:block;margin-bottom:6px;color:var(--green)}.stat span{font-size:14px;color:var(--muted)}.tested{padding:27px 0 56px}.tested p{margin:15px 3px 0;font-size:14px;color:var(--muted)}h2{font-size:clamp(30px,4.2vw,45px);letter-spacing:-.04em;line-height:1.13;margin:10px 0 16px}.section-intro{max-width:710px;color:var(--muted);font-size:17px;margin-bottom:25px}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.step{border:1px solid var(--line);background:var(--panel);padding:22px;border-radius:12px}.step-icon{width:42px;height:42px;display:grid;place-items:center;background:#292844;border-radius:9px;margin-bottom:20px;color:var(--purple)}.step-icon svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.step h3{font-size:19px;letter-spacing:-.3px;margin-bottom:8px}.step p{font-size:15px;color:var(--muted)}.pill{display:inline-block;font-size:12px;color:var(--amber);border:1px solid #735b41;background:#332a23;border-radius:30px;padding:4px 10px;margin-top:17px;font-weight:750}.pill.good{color:var(--green);background:#18352e;border-color:#396455}.two{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:start}.cards{display:grid;gap:14px}.policy{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px 24px}.policy h3{font-size:17px;color:var(--text);margin-bottom:5px}.policy p{color:var(--muted);font-size:15px}.security-note{border-left:3px solid var(--purple);padding-left:17px;color:var(--muted);font-size:15px;margin-top:25px}.status-table{border:1px solid var(--line);border-radius:12px;overflow:hidden}.status-row{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--panel);padding:15px 23px}.status-row+.status-row{border-top:1px solid var(--line)}.status-row span:first-child{font-weight:550}.status-row .pill{margin:0;white-space:nowrap}.status-row span.detail{display:block;color:var(--muted);font-size:14px;font-weight:400}.faq{display:grid;gap:10px}details{border:1px solid var(--line);border-radius:9px;padding:14px 19px;background:var(--panel)}summary{cursor:pointer;font-weight:650}details p{color:var(--muted);margin:12px 0 3px}.foot{padding:27px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}.footer-grid{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.muted{color:var(--muted)}@media(max-width:850px){.hero-grid,.two{grid-template-columns:1fr;gap:34px}.workflow{grid-template-columns:1fr 1fr}.hero{padding:60px 0 35px}.inside{padding:54px 0}.illustration{max-width:600px}.navlinks{gap:16px}}@media(max-width:540px){.wrap{width:calc(100% - 30px)}nav{min-height:60px;flex-wrap:wrap;padding:9px 0}.brand{font-size:17px}.navlinks{gap:14px;flex-wrap:wrap;font-size:13px}.hero{padding-top:44px}.lead{font-size:17px}.illustration{padding:16px}.workflow,.stats{grid-template-columns:1fr}.stat{padding:21px}.stat strong{font-size:31px}.status-row{align-items:flex-start;padding:15px}.status-row .pill{white-space:normal;text-align:center;max-width:120px}.demo-label{font-size:10px}.brand svg{width:30px;height:30px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#top">
+<svg viewBox="0 0 42 42" role="img" aria-label="Transmigration symbol"><path d="M3 12 21 3l18 9v18l-18 9L3 30Z" fill="#26223e" stroke="#b7a4ff" stroke-width="1.7"/><path d="M3 12 21 21l18-9M21 21v18" stroke="#b7a4ff" stroke-width="1.5" fill="none"/><path d="m11 17 10-5 10 5-10 5z" fill="#b7a4ff"/><path d="M28 22v8l-7 4v-8z" fill="#80e3bb"/></svg>
+Transmigration
+</a>
+<div class="navlinks"><a href="#workflow">How it works</a><a href="#principles">Safety</a><a href="#status">Development</a></div>
+</nav>
+</header>
+<main id="top">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow"><span class="dot"></span> In development · Minecraft Java Edition</div>
+<h1>Take your <span>modpack forward.</span></h1>
+<p class="lead">Transmigration is a client-side utility designed to help players move their mods, settings and worlds between Minecraft versions and mod loaders — with less manual work and more control.</p>
+<div class="actions"><a class="btn" href="#workflow">Explore the workflow</a><a class="btn secondary" href="#status">Development status</a></div>
+<p class="subline">Developed by Krzyzul · Initial adapter: Minecraft 1.21.1 / NeoForge</p>
+</div>
+<div class="illustration" aria-label="Illustration of the planned migration process">
+<div class="demo-label">Migration concept <span class="mini-tag">Planned workflow</span></div>
+<div class="instance">
+<svg class="cube" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 44 14v21L24 45 4 35V14Z" fill="currentColor" opacity=".14"/><path d="M24 3 44 14v21L24 45 4 35V14Z M4 14l20 11 20-11M24 25v20" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+<div><strong>Your current instance</strong><small>1.21.1 · NeoForge · source unchanged</small></div>
+</div>
+<div class="pipeline"><div class="pipe-core"></div><div><strong>Audit · resolve · verify</strong><small>Check compatibility and dependencies, then stage a new instance.</small></div></div>
+<div class="instance">
+<svg class="cube new" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 44 14v21L24 45 4 35V14Z" fill="currentColor" opacity=".18"/><path d="M24 3 44 14v21L24 45 4 35V14Z M4 14l20 11 20-11M24 25v20" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m29 31 4 4 7-9" stroke="#80e3bb" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><strong>A separate destination</strong><small>Selected version and loader · verified files</small></div>
+</div>
+<p class="caption">Illustrative workflow. Automatic migration is not yet available in the current development build.</p>
+</div>
+</div>
+</section>
+<section class="tested divider">
+<div class="wrap">
+<div class="stats" aria-label="Local scanner test results">
+<div class="stat"><strong>269</strong><span>JAR files scanned</span></div>
+<div class="stat"><strong>269</strong><span>Locally identified</span></div>
+<div class="stat"><strong>0</strong><span>Unresolved local files</span></div>
+</div>
+<p>Real-world Dev01.3 test in Better Minecraft, Minecraft 1.21.1 NeoForge. Local metadata identification is not a guarantee of published identity, target compatibility, or successful migration.</p>
+</div>
+</section>
+<section id="workflow" class="inside divider">
+<div class="wrap">
+<div class="eyebrow">The intended experience</div>
+<h2>From the title screen to a new instance.</h2>
+<p class="section-intro">The project is being built around four stages. Each stage aims to make the decisions visible rather than silently dropping mods or changing the player's existing installation.</p>
+<div class="workflow">
+<article class="step"><div class="step-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6M10 7v6"/></svg></div><h3>Inventory</h3><p>Inspect installed JAR metadata and file fingerprints in a searchable, read-only local list.</p><span class="pill good">Tested</span></article>
+<article class="step"><div class="step-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="6" rx="2"/><rect x="3" y="15" width="18" height="6" rx="2"/><path d="M7 6h2M7 18h2M12 9v6"/></svg></div><h3>Resolve</h3><p>Identify published files, compare exact version and loader support, and surface dependency issues.</p><span class="pill">In development</span></article>
+<article class="step"><div class="step-icon"><svg viewBox="0 0 24 24"><path d="M12 2 21 6v6c0 5-4 8-9 10-5-2-9-5-9-10V6z"/><path d="m8 12 3 3 5-6"/></svg></div><h3>Safeguard</h3><p>Review unavailable mods and prepare verified backups before copying selected worlds or settings.</p><span class="pill">Planned</span></article>
+<article class="step"><div class="step-icon"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M12 3v10m-4-4 4 4 4-4M7 17h2"/></svg></div><h3>Migrate</h3><p>Build a separate launcher-ready profile or supported import package, without overwriting the source.</p><span class="pill">Planned</span></article>
+</div>
+</div>
+</section>
+<section id="principles" class="inside divider">
+<div class="wrap two">
+<div>
+<div class="eyebrow">Design principles</div>
+<h2>Respect the player. Respect the creator.</h2>
+<p class="section-intro">The migration engine is being designed to protect player data and the rights of the mod authors who make Minecraft modding possible.</p>
+<p class="security-note">Planned CurseForge integration is subject to approval and applicable API terms. Live API use will not begin until authorization and the proposed secure server-side architecture are confirmed.</p>
+</div>
+<div class="cards">
+<article class="policy"><h3>Non-destructive migration</h3><p>Maintain the source instance. Plan a separate destination, verified backups for selected worlds, and an explicit review of incompatibilities. Backups cannot guarantee world compatibility.</p></article>
+<article class="policy"><h3>Authorized distribution</h3><p>Credit original authors and link to official project pages. Only use permitted file downloads. Never mirror restricted files or reconstruct blocked download URLs; provide manual guidance where appropriate.</p></article>
+<article class="policy"><h3>Private credentials</h3><p>Keep API credentials out of distributed mod files. Use a narrowly scoped, owner-operated backend only if approved, with bounded requests and no persistent CurseForge API response caching.</p></article>
+<article class="policy"><h3>Exact self-installation</h3><p>Transmigration's own migrated copy must be selected from its official CurseForge project for the exact target Minecraft version and native loader, with checksum validation. Stop if no compatible official file exists.</p></article>
+</div>
+</div>
+</section>
+<section id="status" class="inside divider">
+<div class="wrap">
+<div class="eyebrow">A transparent roadmap</div>
+<h2>Development status</h2>
+<p class="section-intro">The initial implementation supports the Minecraft 1.21.1 NeoForge client. Additional versions and loaders will be considered after the migration core has been validated.</p>
+<div class="status-table">
+<div class="status-row"><span>Title screen integration<span class="detail">Includes a tested custom-menu placement in Better Minecraft.</span></span><span class="pill good">Tested</span></div>
+<div class="status-row"><span>Read-only local inventory<span class="detail">Mod metadata, bundled JAR detection, fingerprints, search and details.</span></span><span class="pill good">Tested</span></div>
+<div class="status-row"><span>Provider identity prototype<span class="detail">Offline Java and relay tests passed; live CurseForge API access pending.</span></span><span class="pill">Prototype</span></div>
+<div class="status-row"><span>Compatibility and dependency resolution</span><span class="pill">Planned</span></div>
+<div class="status-row"><span>Backups and launcher integration</span><span class="pill">Planned</span></div>
+<div class="status-row"><span>Additional source version / loader adapters</span><span class="pill">Planned</span></div>
+</div>
+</div>
+</section>
+<section class="inside">
+<div class="wrap two">
+<div><div class="eyebrow">Questions</div><h2>Know what to expect.</h2><p class="section-intro">Transmigration is an independent project, not affiliated with Mojang, Microsoft or CurseForge.</p></div>
+<div class="faq">
+<details><summary>Can I migrate a modpack today?</summary><p>Not yet. The initial local inventory is tested, but the automatic migration engine is still under development. Do not treat the prototype as a complete migration tool.</p></details>
+<details><summary>Will every mod work on every target version?</summary><p>No. Some mods may lack an appropriate release, need dependencies, or be incompatible. The intended audit will clearly report these situations and never promise universal compatibility.</p></details>
+<details><summary>Will my worlds and settings be changed?</summary><p>The local scanner is read-only. Planned migration operations will copy selected data into a new instance, with backups and explicit warnings before moving worlds. Some configurations and worlds may not be compatible.</p></details>
+<details><summary>How will mod downloads be handled?</summary><p>The plan is to prioritize permitted CurseForge files, then use legitimate project sources such as GitHub or Modrinth when appropriate. Author permissions and provider policies must be respected.</p></details>
+</div></div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap footer-grid"><span>Transmigration · Developed by Krzyzul</span><span><a id="repository" hidden>Project repository</a> <span id="repoSep" hidden> · </span><a href="#top">Back to top</a></span></div>
+</footer>
+<script>
+(function(){
+  const match=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+  if(match){
+    const repo=location.pathname.split('/').filter(Boolean)[0];
+    if(repo&&/^[a-z0-9_.-]+$/i.test(repo)){
+      const a=document.getElementById('repository');
+      a.href='https://github.com/'+match[1]+'/'+repo;
+      a.hidden=false;document.getElementById('repoSep').hidden=false;
+    }
+  }
+})();
+</script>
+</body>
+</html>
